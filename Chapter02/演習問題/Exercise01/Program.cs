@@ -12,7 +12,7 @@ namespace Exercise01 {
             //    new Song("Close To You", "Carpenters", 276),
             //    new Song("Honesty", "Billy Joel", 231),
             //    new Song("I Will Always Love You", "Whitney Houston", 273),
-            //};
+            //}; 
 
             Console.WriteLine("**** 曲の登録 ****");
 
